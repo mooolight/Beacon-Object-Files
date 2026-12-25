@@ -153,21 +153,8 @@ https://github.com/mooolight/Beacon-Object-Files/blob/main/Windows-BOF-Collectio
 | **BOF**                  | **Use**                                                                                                                                                         |
 |--------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **[ransomware-sim-bof](impact/)**     | Executes a ransomware simulation on a proof of concept file with the most restricted access control.|
-| **[bitlocker-enc](impact/ransom-sim/bitlocker-enc/)**     | Deploy a locker through the BitLocker on-device feature.|
-| **[create-vhdisk](impact/ransom-sim/create-vhdisk)**     | Create a virtual hard disk to store the target files.|
-| **[disable-recovery-msg](impact/ransom-sim/disable-recovery-msg)**     | Ignore all recovery failures within the boot data.|
-| **[inhibitsystemrecovery](impact/ransom-sim/inhibitsystemrecovery)**     | Stops the Volume Shadow Copy service after deleting them.|
 | **[winshutdown-wmi](impact/ransom-sim/winshutdown-wmi)**     | Reboot the device for the inhibition of system recovery to take effect.|
 | **[mooo-de-grace](impact/mooo-de-grace)**     | Test Test Test Test Test Test Test .|
-
-
-## Utilities
-
-| **BOF**                  | **Use**                                                                                                                                                         |
-|--------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **[copyfiles-ext-wmi-bof](utilities/)**     | Copy files of a specific extension from one source drive to another using WMI.|
-| **[copyfiles-dir-wmi-bof](utilities/)**     | Copy a target directory from one source drive to another using WMI.|
-| **[copyfiles-indiv-wmi-bof](utilities/)**     | Copy a single file from one source drive to another using WMI.|
 
 
 
