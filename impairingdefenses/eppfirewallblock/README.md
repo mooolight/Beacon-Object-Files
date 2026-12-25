@@ -54,3 +54,8 @@ Blocking of Endpoint Protection Telemetry directed to its server via Firewall.
 
 ### Dynamic Analysis
 
+
+# Detection and Prevention
+
+- https://mooolight.github.io/IncaSight-Keeping-the-EDR-Online/
+
