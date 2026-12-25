@@ -62,3 +62,7 @@ Executes the fodhelper binary privilege escalation technique
 
 ### Dynamic Analysis
 
+
+# Detection and Prevention
+
+- https://mooolight.github.io/IncaSight-Stopping-the-Fodhelper-UAC-Bypass/
