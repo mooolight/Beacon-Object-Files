@@ -59,3 +59,7 @@ Executes the classic process injection technique through section maps.
 
 ### Dynamic Analysis
 
+
+# Detection and Prevention
+
+- https://mooolight.github.io/IncaSight-Blocking-Section-Map-Injection/
